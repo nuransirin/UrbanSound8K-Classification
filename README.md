@@ -2,7 +2,7 @@
 
 **Öğrenci:** Nuran Şirin (240711021)  
 **Üniversite / Bölüm:** Atatürk Üniversitesi, Yapay Zekâ ve Veri Mühendisliği  
-**Ders:** Derin Öğrenme  
+**Ders:** Derin Öğrenmeye Giriş 
 **Öğretim elemanı:** Prof. Dr. Afshin Ebrahimi
 
 ## 1. Projenin amacı
