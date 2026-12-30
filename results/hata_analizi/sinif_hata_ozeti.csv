@@ -1,0 +1,11 @@
+﻿sinif,toplam,dogru,yanlis,hata_orani,en_sik_karistirilan,karisma_adedi
+air_conditioner,1000,445,555,0.555,engine_idling,145
+engine_idling,1000,571,429,0.429,jackhammer,168
+jackhammer,1000,700,300,0.3,drilling,120
+drilling,1000,727,273,0.273,jackhammer,114
+street_music,1000,771,229,0.229,children_playing,98
+children_playing,1000,782,218,0.218,street_music,91
+siren,929,757,172,0.185145,street_music,56
+dog_bark,1000,846,154,0.154,children_playing,49
+car_horn,429,354,75,0.174825,street_music,32
+gun_shot,374,355,19,0.050802,air_conditioner,8

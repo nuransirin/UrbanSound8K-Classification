@@ -1,0 +1,16 @@
+﻿cift,durum,fold,index,dosya,gercek,tahmin,hedef_turu,hedef_sinif,hedef_softmax,katman,pozitif_harita,tepe_mel_bandi,tepe_zaman_sn,grafik
+1,dogru,7,5246,202516-0-0-11.wav,air_conditioner,air_conditioner,tahmin_ve_gercek,air_conditioner,0.810554,cnn.8,True,0,3.32,gradcam_cift_01.png
+1,yanlis,8,3882,177726-0-0-1.wav,air_conditioner,engine_idling,tahmin,engine_idling,0.678777,cnn.8,True,9,1.718,gradcam_cift_01.png
+1,yanlis,8,3882,177726-0-0-1.wav,air_conditioner,engine_idling,gercek,air_conditioner,0.25369,cnn.8,True,57,3.855,gradcam_cift_01.png
+2,dogru,10,125,102857-5-0-11.wav,engine_idling,engine_idling,tahmin_ve_gercek,engine_idling,0.945568,cnn.8,False,,,gradcam_cift_02.png
+2,yanlis,5,3691,17578-5-0-34.wav,engine_idling,jackhammer,tahmin,jackhammer,0.774071,cnn.8,True,46,3.785,gradcam_cift_02.png
+2,yanlis,5,3691,17578-5-0-34.wav,engine_idling,jackhammer,gercek,engine_idling,0.141011,cnn.8,True,5,3.111,gradcam_cift_02.png
+3,dogru,4,3494,171305-7-9-0.wav,jackhammer,jackhammer,tahmin_ve_gercek,jackhammer,0.96389,cnn.8,True,6,0.139,gradcam_cift_03.png
+3,yanlis,7,8005,77751-7-1-0.wav,jackhammer,drilling,tahmin,drilling,0.761931,cnn.8,True,0,3.297,gradcam_cift_03.png
+3,yanlis,7,8005,77751-7-1-0.wav,jackhammer,drilling,gercek,jackhammer,0.078045,cnn.8,True,6,2.461,gradcam_cift_03.png
+4,dogru,1,6524,46669-4-0-32.wav,drilling,drilling,tahmin_ve_gercek,drilling,0.948919,cnn.8,True,53,0.859,gradcam_cift_04.png
+4,yanlis,4,2351,156362-4-0-0.wav,drilling,jackhammer,tahmin,jackhammer,0.809078,cnn.8,True,6,2.183,gradcam_cift_04.png
+4,yanlis,4,2351,156362-4-0-0.wav,drilling,jackhammer,gercek,drilling,0.106685,cnn.8,True,49,3.971,gradcam_cift_04.png
+5,dogru,6,1002,122738-9-0-12.wav,street_music,street_music,tahmin_ve_gercek,street_music,0.944753,cnn.8,True,6,0.325,gradcam_cift_05.png
+5,yanlis,7,5571,21683-9-0-3.wav,street_music,children_playing,tahmin,children_playing,0.688121,cnn.8,True,17,3.878,gradcam_cift_05.png
+5,yanlis,7,5571,21683-9-0-3.wav,street_music,children_playing,gercek,street_music,0.182616,cnn.8,True,14,0.139,gradcam_cift_05.png

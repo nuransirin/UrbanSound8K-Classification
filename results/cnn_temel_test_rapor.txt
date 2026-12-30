@@ -1,0 +1,16 @@
+                  precision    recall  f1-score   support
+
+ air_conditioner      0.509     0.810     0.625       100
+        car_horn      0.929     0.788     0.852        33
+children_playing      0.634     0.830     0.719       100
+        dog_bark      0.859     0.670     0.753       100
+        drilling      0.842     0.800     0.821       100
+   engine_idling      0.936     0.473     0.629        93
+        gun_shot      0.780     1.000     0.877        32
+      jackhammer      0.800     0.958     0.872        96
+           siren      0.816     0.482     0.606        83
+    street_music      0.872     0.820     0.845       100
+
+        accuracy                          0.749       837
+       macro avg      0.798     0.763     0.760       837
+    weighted avg      0.787     0.749     0.747       837

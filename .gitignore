@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/UrbanSound8K/
+data/ozellikler.npz
+.env
+desktop.ini
+gorseller.zip

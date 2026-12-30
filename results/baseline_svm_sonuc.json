@@ -1,0 +1,29 @@
+{
+  "model": "MFCC(40 ort+std) + SVM(RBF)",
+  "gamma": "scale",
+  "denemeler": [
+    {
+      "C": 0.1,
+      "dogrulama_accuracy": 0.6324,
+      "dogrulama_macro_f1": 0.6086
+    },
+    {
+      "C": 1,
+      "dogrulama_accuracy": 0.6703,
+      "dogrulama_macro_f1": 0.6705
+    },
+    {
+      "C": 10,
+      "dogrulama_accuracy": 0.6716,
+      "dogrulama_macro_f1": 0.6747
+    },
+    {
+      "C": 100,
+      "dogrulama_accuracy": 0.6642,
+      "dogrulama_macro_f1": 0.6667
+    }
+  ],
+  "secilen_C": 10,
+  "test_accuracy": 0.6691,
+  "test_macro_f1": 0.6871
+}

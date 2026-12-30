@@ -1,0 +1,15 @@
+{
+  "model": "cnn_temel",
+  "ayarlar": {
+    "isim": "cnn_temel",
+    "lr": 0.001,
+    "dropout": 0.3,
+    "epoch": 30,
+    "batch": 64,
+    "seed": 42
+  },
+  "dogrulama_accuracy": 0.8088,
+  "dogrulama_macro_f1": 0.8273,
+  "test_accuracy": 0.7491,
+  "test_macro_f1": 0.7599
+}

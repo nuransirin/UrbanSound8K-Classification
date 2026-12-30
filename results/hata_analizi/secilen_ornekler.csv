@@ -1,0 +1,11 @@
+﻿cift,durum,index,fold,dosya,gercek,tahmin,guven,ses_suresi_sn,ses_yolu,secim_grubu_adedi,grafik
+1,dogru,5246,7,202516-0-0-11.wav,air_conditioner,air_conditioner,0.810634,4.0,data/UrbanSound8K/audio/fold7/202516-0-0-11.wav,445,cift_01.png
+1,yanlis,3882,8,177726-0-0-1.wav,air_conditioner,engine_idling,0.67837,4.0,data/UrbanSound8K/audio/fold8/177726-0-0-1.wav,145,cift_01.png
+2,dogru,125,10,102857-5-0-11.wav,engine_idling,engine_idling,0.945586,4.0,data/UrbanSound8K/audio/fold10/102857-5-0-11.wav,571,cift_02.png
+2,yanlis,3691,5,17578-5-0-34.wav,engine_idling,jackhammer,0.774049,4.0,data/UrbanSound8K/audio/fold5/17578-5-0-34.wav,168,cift_02.png
+3,dogru,3494,4,171305-7-9-0.wav,jackhammer,jackhammer,0.9639,1.256,data/UrbanSound8K/audio/fold4/171305-7-9-0.wav,700,cift_03.png
+3,yanlis,8005,7,77751-7-1-0.wav,jackhammer,drilling,0.761851,4.0,data/UrbanSound8K/audio/fold7/77751-7-1-0.wav,120,cift_03.png
+4,dogru,6524,1,46669-4-0-32.wav,drilling,drilling,0.948915,4.0,data/UrbanSound8K/audio/fold1/46669-4-0-32.wav,727,cift_04.png
+4,yanlis,2351,4,156362-4-0-0.wav,drilling,jackhammer,0.809169,4.0,data/UrbanSound8K/audio/fold4/156362-4-0-0.wav,114,cift_04.png
+5,dogru,1002,6,122738-9-0-12.wav,street_music,street_music,0.944725,4.0,data/UrbanSound8K/audio/fold6/122738-9-0-12.wav,771,cift_05.png
+5,yanlis,5571,7,21683-9-0-3.wav,street_music,children_playing,0.688182,4.0,data/UrbanSound8K/audio/fold7/21683-9-0-3.wav,98,cift_05.png
